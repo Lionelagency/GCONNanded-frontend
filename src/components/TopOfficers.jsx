@@ -1,19 +1,21 @@
 import React from "react";
 
-import NangraleImg from '../assets/images/Faculty/Nangrale.jpeg';
+// import NangraleImg from '../assets/images/Faculty/Nangrale.jpeg';
 import ChakreImg from '../assets/images/Faculty/Chakre.jpg';
 import ChandbibiImg from '../assets/images/Faculty/Chandbibi.jpeg';
 import ShaikhImg from '../assets/images/Faculty/Shaikh.jpg';
 import DeshmaneImg from '../assets/images/Faculty/Deshmane.jpg';
 import MadleImg from '../assets/images/Faculty/Madle.jpg';
+import MohiteImg from '../assets/images/Faculty/Mohite.jpeg';
+
 
 const officers = [
-  {
-    name: "Prof. Balaji Nangrale",
-    title: "Principal • Administration",
-    // subtitle: "Governor of Maharashtra",
-    img: NangraleImg,
-  },
+  // {
+  //   name: "Prof. Balaji Nangrale",
+  //   title: "Principal • Administration",
+  //   // subtitle: "Governor of Maharashtra",
+  //   img: NangraleImg,
+  // },
   {
     name: "Prof. Bhimu Chakre",
     title: "Vice Principal • Mental Health Nursing",
@@ -41,6 +43,11 @@ const officers = [
     title: "Tutor • ObGy",
     img: MadleImg,
   },
+  {
+    name: "Mr. Ajay Mohite",
+    title: "Tutor • Community Health",
+    img: MohiteImg,
+  },
 ];
 
 export default function TopOfficers() {
@@ -49,7 +56,7 @@ export default function TopOfficers() {
       {/* Title */}
       <div className="text-center mb-12">
         <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 uppercase tracking-wide">
-          Top Officers of the University
+          Top Faculty of the University
         </h2>
         <div className="mt-2 w-24 h-1 bg-yellow-500 mx-auto"></div>
       </div>

@@ -1,9 +1,9 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import HeroSection from './components/HeroSection';
-import Announcements from './components/Announcements';
+// import Announcements from './components/Announcements';
 import LatestNews from './components/LatestNews';
-import EventsCalendar from './components/EventsCalendar';
+import EventsCalendar from './components/Events';
 import ResearchHighlights from './components/ResearchHighlights';
 import StatsSection from './components/StatsSection';
 import LifeAtIITBombay from './components/LifeAtIITBombay';
@@ -48,7 +48,7 @@ function App() {
               <section id="resources"><Resources /></section>
               {/* <section id="contact-us"><Contact /></section> */}
 
-              <Announcements />
+              {/* <Announcements /> */}
               <LatestNews />
               <EventsCalendar />
               <ResearchHighlights />
